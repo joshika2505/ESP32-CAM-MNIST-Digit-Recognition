@@ -127,7 +127,7 @@ ESP32-CAM-MNIST-Digit-Recognition/
 ├── outputs/
 │   └── README.md
 ├── reports/
-│   └── project_report.docx
+│   └── project_report.pdf
 ├── src/
 │   ├── __init__.py
 │   ├── config.py

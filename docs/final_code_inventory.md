@@ -11,4 +11,4 @@ Honest audit of every source file, its original location (if found), its final r
 | CNN training script | Not found on disk | `training/train_cnn.py` | Reconstructed to match the exact architecture of `models/digit_cnn.keras`. Syntax checked. |
 | ViT training script | Not found on disk | `training/train_vit.py` | Reconstructed from `config.json` and `model.weights.h5` inside `models/digit_vit.keras`. Marked experimental/reconstructed. |
 | Model evaluation script | Not found on disk | `training/evaluate.py` | Newly created to evaluate saved `.keras` models on the MNIST test set. |
-| Project report | `C:\Users\DELL\Downloads\ESP32_CAM_MNIST_Visually_Designed_Report.docx` | `reports/project_report.docx` | Preserved intact (5.31 MB). |
+| Project report | User-provided PDF report (page 2 Wi-Fi credentials permanently blurred) | `reports/project_report.pdf` | Verified redacted image on page 2 (`0.69 MB`). |
